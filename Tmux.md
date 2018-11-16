@@ -1,6 +1,13 @@
 Welcome to Tmux Wiki!
 =====================
 The official verbiage describes tmux as a screen multiplexer, similar to GNU Screen. Essentially that means that tmux lets you tile window panes in a command-line environment. This in turn allows you to run, or keep an eye on, multiple programs within one terminal.
+
+- [Welcome to Tmux Wiki!](#welcome-to-tmux-wiki-)
+      - [2b) Attaching/Detaching](#2b--attaching-detaching)
+      - [2c) Windows/Panes Toggle](#2c--windows-panes-toggle)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 A common use-case for tmux is on a remote server where you have a common layout that you always use, and want a way to quickly jump into and out of. An example would be if you’re connecting through a jump server and have other remote SSH sessions you would like to be connected to simultaneously. Similarly, if you have to hop into Vim, you can use tmux to give you access to your shell or a REPL in the same terminal window for a IDE-like experience.
 
 `tmux` is based around sessions. To start a new session in `tmux`, simply type `tmux new -s sessionname` in your terminal
