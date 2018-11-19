@@ -83,9 +83,9 @@ tmux new -s newsession
 ```
 
 Explanation of command:
-	* [`tmux`](https://github.com/tmux/tmux/wiki) - a terminal multiplexer
-	* `new` //todo
-	* `-s newsession` where 'newsession' is the name of the new session
+* [`tmux`](https://github.com/tmux/tmux/wiki) - a terminal multiplexer
+* `new` - a new terminal window to be used
+* `-s newsession` where 'newsession' is the name of the new session
 
 To signal `tmux` to use the following stroke, use the shortcut: <kbd>Ctrl</kbd> + <kbd>b</kbd> +`following shortcut`
 
